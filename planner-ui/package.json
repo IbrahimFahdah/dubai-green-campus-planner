@@ -1,0 +1,1 @@
+{"name":"deira-planner","private":true,"type":"module","scripts":{"build":"tsc --noEmit && vite build","dev":"vite"},"dependencies":{"maplibre-gl":"^5","react":"^19","react-dom":"^19","three":"^0.180.0"},"devDependencies":{"@types/react":"^19","@types/react-dom":"^19","@types/three":"^0.180.0","playwright-core":"1.56.1","prettier":"^3.10.2","typescript":"^5.9","vite":"^7"}}

@@ -1,0 +1,22 @@
+.deps/
+.venv/
+__pycache__/
+.planner-deps/
+planner-ui/node_modules/
+planner-ui/dist/
+planner-api/local.log
+design-options/
+output/preview/frames/
+output/parking-preview/frames/
+
+# Logs
+*.log
+
+# Generated output is rebuilt locally. Keep only the source package and the film.
+output/*
+!output/p5/
+output/p5/*
+!output/p5/Garden-Court.zip
+!output/p7/
+output/p7/*
+!output/p7/Garden-Court.mp4
