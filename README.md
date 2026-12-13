@@ -6,6 +6,10 @@
 
 > This is a concept study. It is not a surveyed or approved proposal.
 
+## [Try the planner in your browser](https://ibrahimfahdah.github.io/dubai-green-campus-planner/)
+
+Nothing to install. The first visit downloads Python to your browser, so give it a moment. Options you save stay in that browser. A ZIP exported there builds in Blender and re-opens in the web version; the locally run planner may reject it, because tiny numerical differences between the two change a few parking details.
+
 ## The problem with prompting for a layout
 
 You can give AI a map and prompt it again and again for layouts. But results can change from one attempt to the next, miss what you expected, and be hard to analyse.
@@ -111,6 +115,10 @@ To build a Blender scene, export a ZIP from the planner and run:
 ```powershell
 .\.venv\Scripts\python.exe viz-agent/import_design.py path\to\design.zip --output output\review --preview
 ```
+
+## The web version
+
+GitHub Pages has no server, so [pages/](pages/) runs the planner's own Python code in the browser with Pyodide. To rebuild it, run `python pages/build.py` and publish `dist-pages/` to the `gh-pages` branch.
 
 ## More detail
 

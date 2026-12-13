@@ -20,3 +20,6 @@ output/p5/*
 !output/p7/
 output/p7/*
 !output/p7/Garden-Court.mp4
+
+# GitHub Pages build
+dist-pages/
